@@ -1,0 +1,2 @@
+- Q: how to write data to function returning result? use `context.res`
+https://docs.microsoft.com/en-us/azure/azure-functions/functions-bindings-http-webhook-trigger?tabs=in-process%2Cfunctionsv2&pivots=programming-language-javascript
