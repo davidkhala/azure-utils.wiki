@@ -2,5 +2,5 @@
 Almost free instance
 
 ## Azure Purview
-- Data Map: HK$306.18 - €257,69 per month minimum  
+- Data Map: $0.411 per 1 vCore Hour, ~$300 per month
 
