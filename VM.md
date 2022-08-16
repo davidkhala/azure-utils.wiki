@@ -10,6 +10,8 @@ Limitation
 LVM should be used only when it was imported from an on-prem VM. Normally don't recommend using LVM in the cloud as it increases the complexity without benefits. 
 
 - If you wish to expand the root LVM partition this is a [helpful guide](https://www.digitalocean.com/community/tutorials/how-to-use-lvm-to-manage-storage-devices-on-ubuntu-16-04)
+- Oracle Linux image on azure has only LVM snapshot, with /boot volume size only 794M
+
 
 
 
