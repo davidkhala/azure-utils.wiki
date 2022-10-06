@@ -5,3 +5,7 @@ Q: Can I skip associating any NSG?
 
 Q: Where should I associate NSG to
 - Unless you have a specific reason to, we recommend that you associate a network security group to a subnet, or a network interface, but not both. Since rules in a network security group associated to a subnet can conflict with rules in a network security group associated to a network interface, you can have unexpected communication problems that require troubleshooting.[source](https://learn.microsoft.com/en-us/azure/virtual-network/network-security-group-how-it-works)
+
+## Public IP
+### SKU: Basic
+- On provision, take care of its availability zone settings, it has to be specified the same as the vNic. You cannot assign a regional Basic public IP to a single AZ vNic.
