@@ -1,3 +1,10 @@
+## Linux VM Agent
+[Code hosted in Github](https://github.com/Azure/WALinuxAgent)
+
+## Clout-init
+In addition to the Linux Agent providing provisioning functionality, Azure also provides the option of using cloud-init for some Linux OSes.
+
+
 ## Run-Command
 Limitation
 - Output is limited to the last 4,096 bytes.
