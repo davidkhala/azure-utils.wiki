@@ -5,7 +5,7 @@ linked projects
 - Use VSCode
   - https://learn.microsoft.com/en-us/azure/azure-functions/functions-develop-vs-code?tabs=node-v4%2Cpython-v2%2Cisolated-process%2Cquick-create&pivots=programming-language-csharp
   - Install [Azure Functions extension for Visual Studio Code](https://marketplace.visualstudio.com/items?itemName=ms-azuretools.vscode-azurefunctions)
-  - optional: for local debug, run command `Azure Functions: Install or Update Azure Functions Core Tools` in VS Code
+  - optional: for local debug, we need [Azure Functions Core Tools](https://github.com/Azure/azure-functions-core-tools?tab=readme-ov-file#installing) 
 
 # FAQ
 Q: how to write data to function returning result? 
