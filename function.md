@@ -1,3 +1,7 @@
+linked projects
+- https://github.com/davidkhala/fn-node-snippet
+
+# FAQ
 Q: how to write data to function returning result? 
   - [use `context.res`](https://docs.microsoft.com/en-us/azure/azure-functions/functions-bindings-http-webhook-trigger?tabs=in-process%2Cfunctionsv2&pivots=programming-language-javascript)
   - Use the HTTP output binding to **can only** respond to the HTTP request sender (HTTP trigger). This binding is not designed for TimeTrigger
