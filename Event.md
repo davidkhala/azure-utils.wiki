@@ -1,0 +1,1 @@
+[Event Hub vs Event Grid](https://dev.to/ipazooki/azure-event-grid-vs-event-hub-1dcb)
