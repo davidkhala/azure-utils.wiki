@@ -1,4 +1,7 @@
-linked projects
+# Azure Function 
+Azure Functions are built on top of the App Service infrastructure. 
+
+# linked projects
 - https://github.com/davidkhala/fn-node-snippet
 
 # Dev
