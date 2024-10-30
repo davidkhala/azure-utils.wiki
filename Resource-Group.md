@@ -1,0 +1,1 @@
+Region of Resource Group is used for Data residency of metadata within Resource Group
