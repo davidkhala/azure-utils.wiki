@@ -1,0 +1,1 @@
+Azure [Pricing Calculator](https://azure.microsoft.com/en-us/pricing/calculator/) uses 730 hours as 1 month PAYG
