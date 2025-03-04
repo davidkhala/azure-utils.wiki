@@ -8,6 +8,8 @@ Data Collection Endpoints (DCEs) allow you to uniquely configure ingestion setti
 Data collection rules (DCRs) define data collected by Azure Monitor and specify how and where that data should be sent or stored. 
 > The REST API call must specify a DCR to use. 
 
+> When you [create a custom table](https://learn.microsoft.com/en-us/azure/azure-monitor/logs/create-custom-table#create-a-custom-table) in a Log Analytics workspace using the Azure portal, a DCR that can be used with the Logs ingestion API is created for you.
+
 ## Log Analytics workspace tables
 Custom logs can send data to **Log Analytics workspace tables**.
 > The target table must exist before you can send data to it.
