@@ -25,4 +25,6 @@ built-in tables
 - [WindowsEvents](https://learn.microsoft.com/en-us/azure/azure-monitor/reference/tables/windowsevent)
 
 Provision
+- Ensure **Data Collection Endpoint** in the region
+  -  Monitor -> **Settings/Data Collection Endpoints** ->
 - From the Log Analytics workspaces menu, select **Settings/Tables**.
