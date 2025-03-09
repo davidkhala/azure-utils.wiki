@@ -1,3 +1,4 @@
+[ingestion api](https://learn.microsoft.com/en-us/azure/azure-monitor/logs/logs-ingestion-api-overview)
 # Log Analytics workspaces
 [portal](https://portal.azure.com/#browse/Microsoft.OperationalInsights%2Fworkspaces)
 # Azure Monitor
