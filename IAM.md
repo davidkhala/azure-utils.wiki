@@ -1,3 +1,4 @@
+Role assignment will not be effective immediately
 # Entra ID
 aka. Azure AD
 
