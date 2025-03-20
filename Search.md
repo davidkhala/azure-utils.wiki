@@ -8,4 +8,7 @@
 > **Azure AI Search** (November 2023) Renamed to align with Azure AI services and customer expectations.
 
 
+primary workloads
+- Indexing
+- Querying
 
