@@ -2,6 +2,10 @@ Welcome to the azure-utils wiki!
 
 - [Azure Portal settings](https://portal.azure.com/#settings)
 
+# [Azure Learn Sandbox](https://learn.microsoft.com/en-us/training/modules/describe-core-architectural-components-of-azure/4-exercise-explore-learn-sandbox/)
+- Lifetime: 60 minutes
+- You can have up to 10 sandboxes daily
+
 
 # Support Plan
 Developer Plan
