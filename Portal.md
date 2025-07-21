@@ -16,6 +16,9 @@ Dashboard is a customizable collection of UI tiles displayed in the Azure portal
 - Dashboard is stored as JSON file
   - You can download a dashboard and edit the file directly, then upload it again to Azure.
   - Azure stores dashboards within resource groups (like any other resource)
+- if a tile has a gray bottom right-hand corner indicator, you can resize it by dragging it.
+  - However, some tiles have a set size, and you can only edit their size programmatically. 
+
 
 ## Azure Cloud Shell
 - entrance [1](https://shell.azure.com/), [2](https://portal.azure.com/#cloudshell/)
