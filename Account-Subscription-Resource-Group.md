@@ -8,6 +8,9 @@ There are two types of subscription boundaries that you can use:
 - Access control boundary: Azure applies access-management policies at the subscription level, and you can create separate subscriptions to reflect different organizational structures. 
 <img width="654" height="269" alt="image" src="https://github.com/user-attachments/assets/6a94a05c-5885-4f44-a231-7b436ce3dc0a" />
 
+## Azure management groups
+dealing with complexity: multiple applications, multiple development teams, in multiple geographies.
+
 # Azure Resource Group
 <img width="604" height="479" src="https://github.com/user-attachments/assets/2b4f84b6-365d-49cd-8a00-1d361e66a227" />
 
