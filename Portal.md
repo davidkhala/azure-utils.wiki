@@ -11,4 +11,14 @@ Best use cases
 
 
 ## Azure Cloud Shell
-- https://shell.azure.com/ or https://portal.azure.com/#cloudshell/
+- entrance [1](https://shell.azure.com/) or [2](https://portal.azure.com/#cloudshell/)
+- A regular Cloud Shell session runs in a container in a Microsoft network separate from your resources.
+- Ping is not supported. TCP is supported
+
+bash mode
+- based on Debian
+
+pwsh
+
+
+
