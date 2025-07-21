@@ -8,7 +8,9 @@ Best use cases
 - Configure *Language and regional format*
 
 ## Dashboards
-
+Dashboard is a customizable collection of UI tiles displayed in the Azure portal.
+- You can add, remove, and position tiles to create the exact view you want, then save that view as a dashboard.
+- You can share your dashboards with other team members.
 
 ## Azure Cloud Shell
 - entrance [1](https://shell.azure.com/), [2](https://portal.azure.com/#cloudshell/)
