@@ -5,7 +5,7 @@ Best use cases
 - when you want to look at configuration options in detail.
 
 [Azure Portal settings](https://portal.azure.com/#settings)
-
+- Configure *Language and regional format*
 
 ## Dashboards
 
