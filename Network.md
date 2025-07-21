@@ -1,3 +1,8 @@
+# Azure Virtual Networks
+
+# Azure virtual subnets, peering, 
+# Azure DNS, VPN Gateway, and ExpressRoute.
+
 ## Network Security Group (NSG)
 Q: Can I skip associating any NSG?
 - Traffic is allowed to [VM4](https://learn.microsoft.com/en-us/azure/virtual-network/network-security-group-how-it-works#inbound-traffic), because a network security group isn't associated to Subnet3, or the network interface in the virtual machine. All network traffic is allowed through a subnet and network interface if they don't have a network security group associated to them.
