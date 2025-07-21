@@ -12,6 +12,7 @@ Dashboard is a customizable collection of UI tiles displayed in the Azure portal
 - You can add, remove, and position tiles to create the exact view you want, then save that view as a dashboard.
 - You can share your dashboards with other team members.
   - AuthR: use role-based access control (RBAC) to control who can access each dashboard.
+  - Dashboards are initially private
 - Dashboard is stored as JSON file
   - You can download a dashboard and edit the file directly, then upload it again to Azure.
   - Azure stores dashboards within resource groups (like any other resource)
