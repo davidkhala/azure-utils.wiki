@@ -1,5 +1,5 @@
 
-# Portal
+# Azure Portal
 Best use cases
 - interface for carrying out single tasks
 - when you want to look at configuration options in detail.
@@ -8,3 +8,7 @@ Best use cases
 
 
 ## Dashboards
+
+
+## Azure Cloud Shell
+- https://shell.azure.com/ or https://portal.azure.com/#cloudshell/
