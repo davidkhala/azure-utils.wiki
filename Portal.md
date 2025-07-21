@@ -24,6 +24,6 @@ bash mode
 - based on Debian
 
 PowerShell mode
-
+- exclusive built-in: `sqlcmd`, `Invoke-Sqlcmd`
 
 
