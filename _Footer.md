@@ -1,4 +1,3 @@
-[Analytic product line](https://azure.microsoft.com/en-in/products/category/analytics)
 
 # Azure China
 provision
