@@ -1,8 +1,12 @@
 # Azure Function 
-Azure Functions are built on top of the App Service infrastructure. 
+Azure Functions are built on top of the [App Service](./App-Service) infrastructure. 
 
-# linked projects
+linked projects
 - https://github.com/davidkhala/fn-node-snippet
+
+# Durable Functions
+Stateful functions
+- A context will be passed through the function to track prior activity.
 
 # Dev
 - Use VSCode
