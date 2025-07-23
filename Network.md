@@ -1,6 +1,20 @@
-# Azure Virtual Networks
+# Azure Virtual Network (VNet)
+- similar but simpler than AWS VPC
+- is a private IP address space
+- divide the IP space into subsets
+- To link Az resources to VNet, use **service endpoints** to connect to other Azure resource types(e.g. Azure SQL DB, storage accounts)
 
-# Azure virtual subnets, peering, 
+Connect to on-prem
+- Point-to-site VNet: from a computer outside your org into your corp network. The computer init an VPN connection to VNet
+- Site-to-Site VNet: link your on-prem VPN device or gateway to **Azure VPN gateway** in VNet. Devices in Azure can appear as being on the on-prem network.
+  - encrypted but internet connection (like https)
+
+
+
+# Azure Virtual subnet
+- aka. subset
+- 
+# peering, 
 # Azure DNS, VPN Gateway, and ExpressRoute.
 
 ## Network Security Group (NSG)
