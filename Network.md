@@ -6,7 +6,7 @@
 
 Connect to on-prem
 - Point-to-site VNet: from a computer outside your org into your corp network. The computer init an VPN connection to VNet
-  - by Azure Virtual WAN
+  - by Azure Virtual WAN or Azure VPN gateway
 - Site-to-Site VNet: link your on-prem VPN device or gateway to **Azure VPN gateway**.
   - Devices in Azure can appear as being on the on-prem network.
 - Azure ExpressRoute
