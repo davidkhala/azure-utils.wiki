@@ -99,7 +99,8 @@ allows 2 VNet to connect directly
 
 # Azure DNS
 - based on Azure Resource Mangaer
-
+- **Not a domain name registrar**: You can't use Azure DNS to buy a domain name. 
+  - Solution: you can buy a domain name by using App Service domains. 
 # Azure Virtual WAN
 
 
