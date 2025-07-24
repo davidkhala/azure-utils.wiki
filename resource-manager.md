@@ -1,6 +1,21 @@
 # Azure Resource Manager (ARM)
-base class of Azure resource
-## Azure Resource Locking
+
+- As orchestrator of any resource, run standard workflows
+  - provision
+    1. Principal send a request (e.g., deploy a VM).
+    2. ARM authenticates and authorizes it.
+    3. It routes the request to the correct resource provider (e.g. Microsoft.Compute).
+    4. The provider creates or modifies the resource.
+    5. ARM returns the result to you.
+- As base class of Azure resource, it provides
+  - Role-Based Access Control (RBAC)
+  - Tagging
+  - Resource Locking
+- As IaC
+  - Use ARM templates or Bicep files to define and automate deployments.
+
+
+## Resource Locking
 prevent accidental deletion or modification of critical resources in Azure.
 - Overrides permissions: Even if a user has delete or write access via RBAC, a resource lock can block those actions.
 - Applies at multiple levels: You can lock a subscription, resource group, or individual resource.
