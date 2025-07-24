@@ -98,7 +98,7 @@ allows 2 VNet to connect directly
 
 
 # Azure DNS
-
+- based on Azure Resource Mangaer
 
 # Azure Virtual WAN
 
