@@ -32,7 +32,15 @@ a type of VNet gateway deployed in a dedicated subnet of VNet
   - support transitive routing with BGP
 - suitable for non-prod: Temporary connectivity during testing or migration
   - easiser and cheaper to setup
-  - support 
+- HA
+  - **Active/standby**: default configuration. it is transparent to user
+    - failover restore: 90 seconds 
+    - switchover restore: some seconds
+  - **Active/active**: powered by BGP routing protocol
+    - assign unique public IP to each instance
+    - might need additional on-prem VPN device
+  - **Zone-redundant** deployment
+    - is a different SKU
 
 
 VPN Gateway types
@@ -43,11 +51,33 @@ VPN Gateway types
   - **preferred connection** method for on-premises devices
   - can coexist with ExpressRoute gateway
     - as failover path when ExpressRoute fail (configured by BGP failover)
-    - 
+
 
 
 ## Azure ExpressRoute
-A type of gateway in VNet
+- enable direct accesss to M365, D365 and Azure
+- exceptions: with ExpressRoute connection, DNS queries, certificate revocation list checking, and Azure Content Delivery Network requests are still sent over the public internet.
+
+
+
+connectivity models
+- **colocation**: your facility being physically colocated at a cloud exchange(e.g. ISP)
+  - you can request a virtual cross-connect to the Microsoft cloud.
+- Point-to-point Ethernet connection: a point-to-point connection from your facility to the Microsoft cloud.
+- Any-to-any networks
+  - integrate WAN with Azure by providing connections to your offices and datacenters.
+- Directly from ExpressRoute sites (ExpressRoute Direct)
+
+### ExpressRoute Direct
+connect directly into the Microsoft's global network at a peering location strategically distributed across the world.
+- provides dual 100 Gbps or 10-Gbps connectivity, which supports Active/Active connectivity at scale.
+### ExpressRoute Circuit: the direct connection between on-prem site and Microsoft network
+
+### ExpressRoute Global Reach: connect ExpressRoute circuits
+- e.g. you had an office in Asia and a datacenter in Europe, both with ExpressRoute circuits connecting them to the Microsoft network. You could use ExpressRoute Global Reach to connect those two facilities, allowing them to communicate without transferring data over the public internet.
+
+
+### ExpressRoute gateway in VNet
 - no travel over internet: a dedicated private connectivity to Azure 
 - provides greater bandwidth
 - doesn’t support transitive routing across VNets.
@@ -68,6 +98,7 @@ allows 2 VNet to connect directly
 
 
 # Azure DNS
+
 
 # Azure Virtual WAN
 
