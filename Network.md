@@ -67,7 +67,9 @@ allows 2 VNet to connect directly
 - Not Encrypted
 
 
-# Azure DNS, VPN Gateway.
+# Azure DNS
+
+# Azure Virtual WAN
 
 
 
