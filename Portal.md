@@ -31,7 +31,8 @@ forbidden usecase
 - You need admin permissions, e.g. sudo access
 - You need storage from different regions. 
 - You need to open multiple sessions concurrently.
-  - Azure Cloud Shell allows only one instance at time and isn't suitable for concurrent work across multiple subscriptions or tenants.
+  - Azure Cloud Shell allows only one instance at time 
+- You want to work across multiple subscriptions or tenants.
 ### Modes
 - switch to PowerShell mode by `pwsh`
 - switch to bash mode by `bash`
