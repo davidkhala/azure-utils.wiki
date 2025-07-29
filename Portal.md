@@ -25,7 +25,13 @@ Dashboard is a customizable collection of UI tiles displayed in the Azure portal
 - A regular Cloud Shell session runs in a container in a Microsoft network separate from your resources.
 - Ping is not supported. TCP is supported
 
-
+forbidden usecase
+- long running scripts > 20 minutes
+  - your session is disconnected without warning, and the current state is lost.
+- You need admin permissions, e.g. sudo access
+- You need storage from different regions. 
+- You need to open multiple sessions concurrently.
+  - Azure Cloud Shell allows only one instance at time and isn't suitable for concurrent work across multiple subscriptions or tenants.
 ### Modes
 - switch to PowerShell mode by `pwsh`
 - switch to bash mode by `bash`
