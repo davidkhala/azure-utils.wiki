@@ -8,8 +8,12 @@ There are two types of subscription boundaries that you can use:
 - Access control boundary: Azure applies access-management policies at the subscription level, and you can create separate subscriptions to reflect different organizational structures. 
 <img width="654" height="269" alt="image" src="https://github.com/user-attachments/assets/6a94a05c-5885-4f44-a231-7b436ce3dc0a" />
 
-## Azure management groups
-dealing with complexity: multiple applications, multiple development teams, in multiple geographies.
+# Azure management groups
+logical container of subscriptions
+- dealing with complexity: multiple applications, multiple development teams, in multiple geographies.
+- up to 10000 management groups in a single directory
+- A management group tree can support up to six levels of depth (excluding root level and subscription level.)
+- **No forest**: Each management group and subscription can support only one parent.
 
 # Azure Resource Group
 <img width="604" height="479" src="https://github.com/user-attachments/assets/2b4f84b6-365d-49cd-8a00-1d361e66a227" />
