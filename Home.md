@@ -1,6 +1,6 @@
 Welcome to the azure-utils wiki!
 
-
+[Kusto QL](https://github.com/davidkhala/sql/wiki/Kusto)
 
 # [Azure Learn Sandbox](https://learn.microsoft.com/en-us/training/modules/describe-core-architectural-components-of-azure/4-exercise-explore-learn-sandbox/)
 - Lifetime: 60 minutes
