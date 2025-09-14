@@ -1,3 +1,4 @@
 # Azure AI Foundry
-The unified portal of Azure AI services
+The platform of Azure AI services
+- [portal](https://ai.azure.com/)
 ## Azure Open AI
