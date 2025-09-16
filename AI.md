@@ -1,6 +1,11 @@
 # Azure AI Foundry
 The platform of Azure AI services
 - [portal](https://ai.azure.com/)
+
+## Resource
+- Resource name is Globally unique
+  - If the resource using the name was deleted in the last 48 hours, you may need to [purge the deleted resource](https://go.microsoft.com/fwlink/?linkid=2215493).
+  - 
 ## Project
 all project region inherit from AI Foundry
 # Azure Open AI
