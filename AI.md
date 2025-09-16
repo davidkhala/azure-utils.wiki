@@ -1,6 +1,8 @@
 # Azure AI Foundry
 The platform of Azure AI services
 - [portal](https://ai.azure.com/)
+## Project
+all project region inherit from AI Foundry
 # Azure Open AI
 
 Deprecated notice
