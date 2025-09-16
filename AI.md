@@ -2,8 +2,9 @@
 The platform of Azure AI services
 - [portal](https://ai.azure.com/)
 
+grouping hierarchy: Resource > Project
 ## Resource
-- Resource name is Globally unique
+- Resource name is **globally unique**
   - If the resource using the name was deleted in the last 48 hours, you may need to [purge the deleted resource](https://go.microsoft.com/fwlink/?linkid=2215493).
   - 
 ## Project
