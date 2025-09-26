@@ -9,6 +9,13 @@ grouping hierarchy: Resource > Project
 - Design: one resource per azure region
 ## Project
 all project region inherit from AI Foundry
+
+## Limit
+- Models not found
+ - Tongyi
+ - Claude
+
+
 # Azure Open AI
 
 Deprecated notice
