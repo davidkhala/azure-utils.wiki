@@ -12,9 +12,10 @@ all project region inherit from AI Foundry
 
 ## Limit
 - Models not found
- - Tongyi
- - Claude
-
+  - QWEN
+  - Claude
+- As of Oct 2025, `Web search options` in `Chat Completion` API not supported in any models of Azure AI Foundry
+  - you have to use agent pattern with `Bing Grounding Tool`, `Azure AI Search Tool` in  tool list
 
 # Azure Open AI
 
