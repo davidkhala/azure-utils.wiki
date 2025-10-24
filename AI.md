@@ -15,7 +15,8 @@ all project region inherit from AI Foundry
   - QWEN
   - Claude
 - As of Oct 2025, `Web search options` in `Chat Completion` API not supported in any models of Azure AI Foundry
-  - you have to use agent pattern with `Bing Grounding Tool`, `Azure AI Search Tool` in  tool list
+  - Solution: use agent pattern with `Bing Grounding Tool`, `Azure AI Search Tool` in  tool list
+  - [source](https://learn.microsoft.com/en-us/answers/questions/5566366/when-azure-openai-enables-or-changes-its-web-searc)
 
 # Azure Open AI
 
