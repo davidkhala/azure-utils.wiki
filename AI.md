@@ -25,3 +25,10 @@ Deprecated notice
 
 <img  alt="image" src="https://github.com/user-attachments/assets/183bf50a-c231-470d-8fe6-fc09667ae7ef" />
 
+
+# Agent tools
+
+
+## Grounding
+Grounding with Bing Search
+- price: $35 per 1K transactions -> $0.035 per tx
