@@ -1,3 +1,9 @@
+# Azure AI Search
+formerly known as Azure Cognitive Search
+- having vector
+- standalone outside AI Foundry
+
+
 # Azure AI Foundry
 The platform of Azure AI services
 - [portal](https://ai.azure.com/)
