@@ -27,7 +27,7 @@ all project region inherit from AI Foundry
 
 ## Pricing
 Models
-- Use `GPT-4-Turbo-128K` for pricing `gpt-4o` model
+- Use `GPT-4o-1120` for pricing `gpt-4o` model
 
 # Azure Open AI
 
