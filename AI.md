@@ -4,9 +4,10 @@ formerly known as Azure Cognitive Search
 - standalone outside AI Foundry
 
 
-# Azure AI Foundry
+# Microsoft Foundry
 The platform of Azure AI services
 - [portal](https://ai.azure.com/)
+- aka. Azure AI Foundry
 
 grouping hierarchy: Resource > Project
 ## Resource
