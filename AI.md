@@ -25,6 +25,10 @@ all project region inherit from AI Foundry
   - Solution: use agent pattern with `Bing Grounding Tool`, `Azure AI Search Tool` in  tool list
   - [source](https://learn.microsoft.com/en-us/answers/questions/5566366/when-azure-openai-enables-or-changes-its-web-searc)
 
+## Pricing
+Models
+- Use `GPT-4-Turbo-128K` for pricing `gpt-4o` model
+
 # Azure Open AI
 
 Deprecated notice
