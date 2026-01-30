@@ -29,6 +29,9 @@ all project region inherit from AI Foundry
 Models
 - Use `GPT-4o-1120` for pricing `gpt-4o` model
 
+[Deployment Types](https://learn.microsoft.com/en-us/azure/ai-foundry/foundry-models/concepts/deployment-types?view=foundry)
+
+
 # Azure Open AI
 
 Deprecated notice
