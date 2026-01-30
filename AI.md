@@ -30,7 +30,7 @@ Models
 - Use `GPT-4o-1120` for pricing `gpt-4o` model
 
 [Deployment Types](https://learn.microsoft.com/en-us/azure/ai-foundry/foundry-models/concepts/deployment-types?view=foundry)
-
+- there is no fixed concurrency number can be guaranteed
 
 # Azure Open AI
 
