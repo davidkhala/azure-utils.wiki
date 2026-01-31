@@ -31,7 +31,7 @@ Models
 
 [Deployment Types](https://learn.microsoft.com/en-us/azure/ai-foundry/foundry-models/concepts/deployment-types?view=foundry)
 - there is no fixed concurrency number can be guaranteed
-
+- 每种模型都有自己的 PTU → TPS（tokens per second）换算表。
 # Azure Open AI
 
 Deprecated notice
